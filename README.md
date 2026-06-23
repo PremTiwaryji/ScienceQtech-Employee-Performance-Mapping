@@ -1,6 +1,10 @@
 # ScienceQtech-Employee-Performance-Mapping
 SQL-based Employee Performance Analysis and Workforce Insights using MySQL Workbench.
 
+---
+
+![Project Thumbnail](Thumbnail.png)
+
 # ScienceQtech Employee Performance Mapping
 
 ## Project Overview
@@ -109,8 +113,12 @@ The project successfully demonstrates the practical implementation of SQL for em
 
 ---
 
-## Author
+## Author 
+**Name:** Prem Tiwary  
+**Email:** premtiwary7050@gmail.com 
+**LinkedIn:** www.linkedin.com/in/prem-tiwary
 
-Prem Kumar Tiwary
+---
 
-Aspiring Data Analyst | SQL | Python | Power BI | Tableau
+## License
+This repository is for demonstration and learning purposes. Feel free to reuse the code with attribution.
